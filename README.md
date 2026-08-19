@@ -1,4 +1,4 @@
-# Abdallah
+# Hi, I'm Abdallah 👋
 
 Bachelor's Degree in IT and Information Systems
 
@@ -14,8 +14,8 @@ I'm a software developer focused on backend development with Java and Spring Boo
 
 - **Languages**: Java
 - **Frameworks**: Spring Boot
-- **Databases**: SQL, SQLite
-- **Tools**: Git
+- **Databases**: MySQL, SQLite
+- **Tools**: Git, Github
 
 ---
 
