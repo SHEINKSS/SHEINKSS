@@ -1,6 +1,6 @@
 # Abdallah
 
-Backend Developer | Bachelor's Degree in IT and Information Systems
+Bachelor's Degree in IT and Information Systems
 
 ---
 
